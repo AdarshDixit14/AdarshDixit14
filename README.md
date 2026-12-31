@@ -9,11 +9,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=70A5FD&center=true&vCenter=true&width=650&lines=Building+Full+Stack+Web+Applications;Solving+DSA+Problems+in+Java;Exploring+Agentic+AI+%26+AI+Agents;Learning+Something+New+Every+Day!" alt="Typing SVG" />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=adarshdixit14&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
-  <img src="https://img.shields.io/github/followers/adarshdixit14?style=for-the-badge&color=blue" />
-  <img src="https://img.shields.io/github/stars/adarshdixit14?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&color=yellow" />
-</p>
 
 ---
 
@@ -78,15 +73,8 @@ An AI-powered interview preparation project.
 
 A full-stack web development project.
 
-- 🔗 Add your repository link here.
+- 🔗 [View Repository](https://github.com/AdarshDixit14/WanderLust)
 
-### 📊 Smart Attendance System
-
-A project focused on simplifying attendance management.
-
-- 🔗 Add your repository link here.
-
----
 
 ## 📊 GitHub Analytics
 
@@ -109,21 +97,6 @@ A project focused on simplifying attendance management.
 
 ---
 
-## 🏆 GitHub Achievements
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=adarshdixit14&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" width="100%" />
-</p>
-
----
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/AdarshDixit14/AdarshDixit14/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
-</p>
-
----
 
 ## 🤝 Connect With Me
 
